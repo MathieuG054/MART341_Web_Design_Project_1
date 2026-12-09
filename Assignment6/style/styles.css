@@ -182,4 +182,24 @@ th {
 
 .back-to-top:hover {
   background-color: #573efd;
+}.image-row {
+  display: flex;
+  justify-content: center; /* Centers the row horizontally (use space-between or flex-start if preferred) */
+  align-items: center;     /* Vertically centers images if they have different heights */
+  gap: 15px;               /* Adds clean spacing between each image */
+}
+
+.image-row img {
+  max-width: 100%;         /* Prevents images from overflowing their container */
+  height: auto;            /* Keeps original proportions */
+}
+.video-player {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    margin: 20px auto;
+    background-color: #573efd;
+    border: 3px solid #280137);
+    box-sizing: border-box;
 }
